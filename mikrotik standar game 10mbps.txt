@@ -1,0 +1,139 @@
+#ip games online silahkan copy paste di terminal winbox dari https://pastebin.com/raw/UXupwxrd
+/ip firewall address-list
+add address=10.0.0.0/8 list=private-lokal
+add address=172.16.0.0/12 list=private-lokal
+add address=192.168.0.0/16 list=private-lokal
+
+#pastikan ros mikrotik terdapat fitur "raw"
+/ip firewall raw
+add action=drop chain=prerouting dst-port=53,5353 protocol=tcp src-address-list=!private-lokal
+add action=drop chain=prerouting dst-port=53,5353 protocol=udp src-address-list=!private-lokal
+add action=drop chain=prerouting dst-port=443 protocol=udp
+add action=add-dst-to-address-list address-list=googlevideoDOTcom address-list-timeout=0s chain=prerouting content=.youtube.com dst-address-list=!private-lokal \
+    src-address-list=private-lokal
+add action=add-dst-to-address-list address-list=googlevideoDOTcom address-list-timeout=0s chain=prerouting content=.googlevideo.com dst-address-list=!private-lokal \
+    src-address-list=private-lokal
+add action=add-dst-to-address-list address-list=sosmed address-list-timeout=0s chain=prerouting content=.facebook dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=sosmed address-list-timeout=0s chain=prerouting content=.fbcdn.net dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=sosmed address-list-timeout=0s chain=prerouting content=.instagram dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=sosmed address-list-timeout=0s chain=prerouting content=.twitter dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=sosmed address-list-timeout=0s chain=prerouting content=.twimg dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=sosmed address-list-timeout=0s chain=prerouting content=.path.com dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=sosmed address-list-timeout=0s chain=prerouting content=.telegram dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=sosmed address-list-timeout=0s chain=prerouting content=.whatsapp dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=streaming address-list-timeout=0s chain=prerouting content=.mp4 dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=streaming address-list-timeout=0s chain=prerouting content=.flv dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=streaming address-list-timeout=0s chain=prerouting content=.mkv dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=streaming address-list-timeout=0s chain=prerouting content=.3gp dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=streaming address-list-timeout=0s chain=prerouting content=.ts dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+add action=add-dst-to-address-list address-list=streaming address-list-timeout=0s chain=prerouting content=.m3u dst-address-list=!private-lokal src-address-list=\
+    private-lokal
+
+
+#mangle
+/ip firewall mangle
+add action=accept chain=input dst-address-list=private-lokal src-address-list=private-lokal
+add action=accept chain=prerouting dst-address-list=private-lokal src-address-list=private-lokal
+add action=accept chain=forward dst-address-list=private-lokal src-address-list=private-lokal
+add action=accept chain=postrouting dst-address-list=private-lokal src-address-list=private-lokal
+add action=accept chain=output dst-address-list=private-lokal src-address-list=private-lokal
+
+add action=add-dst-to-address-list address-list=games address-list-timeout=0s chain=prerouting comment=games connection-rate=0-255999 dst-address-list=!private-lokal \
+    dst-port=!21,22,23,80,81,88,5050,843,443,182,8777,1935,8000-8081,282 protocol=tcp src-address-list=private-lokal
+add action=add-dst-to-address-list address-list=games address-list-timeout=0s chain=prerouting comment=games connection-rate=0-255999 dst-address-list=!private-lokal \
+    dst-port=!21,22,23,80,81,88,5050,843,443,182,8777,1935,8000-8081,282 protocol=udp src-address-list=private-lokal
+add action=jump chain=forward dst-address-list=private-lokal jump-target=qos-in src-address-list=!private-lokal
+add action=jump chain=prerouting dst-address-list=private-lokal jump-target=qos-in src-address-list=!private-lokal
+add action=mark-packet chain=qos-in comment=vip-in new-packet-mark=vip-in passthrough=no protocol=icmp
+add action=mark-packet chain=qos-in comment=vip-in new-packet-mark=vip-in passthrough=no protocol=igmp
+add action=mark-packet chain=qos-in comment=vip-in new-packet-mark=vip-in passthrough=no port=53,5353 protocol=tcp
+add action=mark-packet chain=qos-in comment=vip-in new-packet-mark=vip-in passthrough=no port=53,5353 protocol=udp
+add action=mark-packet chain=qos-in comment=remote-in new-packet-mark=remote-in passthrough=no port=21,22,23,8291,5938,5900-5911,1701-1723,1914 protocol=tcp
+add action=mark-packet chain=qos-in comment=remote-in new-packet-mark=remote-in passthrough=no port=21,22,23,8291,5938,5900-5911,1701-1723,1914 protocol=udp
+add action=mark-packet chain=qos-in comment=patch-in new-packet-mark=patch-in passthrough=no port=12671-12675 protocol=tcp
+add action=mark-packet chain=qos-in comment=patch-in new-packet-mark=patch-in passthrough=no port=12671-12675 protocol=udp
+add action=mark-packet chain=qos-in comment=games-in new-packet-mark=games-in passthrough=no port=!21,22,23,80,81,88,5050,843,443,182,8777,1935,8000-8081,282 protocol=tcp \
+    src-address-list=games
+add action=mark-packet chain=qos-in comment=games-in new-packet-mark=games-in passthrough=no port=!21,22,23,80,81,88,5050,843,443,182,8777,1935,8000-8081,282 protocol=udp \
+    src-address-list=games
+add action=mark-packet chain=qos-in comment=patch-in new-packet-mark=patch-in passthrough=no src-address-list=games
+add action=mark-packet chain=qos-in comment=googlevideo new-packet-mark=googlevideo-in passthrough=no src-address-list=googlevideoDOTcom
+add action=mark-packet chain=qos-in comment=stream-in new-packet-mark=stream-in passthrough=no port=182,282,8777,1935 protocol=tcp
+add action=mark-packet chain=qos-in comment=stream-in new-packet-mark=stream-in passthrough=no port=182,282,8777,1935 protocol=udp
+add action=mark-packet chain=qos-in comment=stream-in new-packet-mark=stream-in passthrough=no src-address-list=streaming
+add action=mark-packet chain=qos-in comment=rate-in connection-rate=512k-100M new-packet-mark=rate-in passthrough=no
+add action=mark-packet chain=qos-in comment=sosmed new-packet-mark=sosmed-in passthrough=no port=80,81,88,443,5050-5060,8000-8081,843 protocol=tcp src-address-list=sosmed
+add action=mark-packet chain=qos-in comment=sosmed new-packet-mark=sosmed-in passthrough=no port=80,81,88,443,5050-5060,8000-8081,843 protocol=udp src-address-list=sosmed
+add action=mark-packet chain=qos-in comment=browsing-in new-packet-mark=browsing-in passthrough=no port=80,81,88,443,5050-5060,8000-8081,843 protocol=tcp
+add action=mark-packet chain=qos-in comment=browsing-in new-packet-mark=browsing-in passthrough=no port=80,81,88,443,5050-5060,8000-8081,843 protocol=udp
+add action=mark-packet chain=qos-in comment=unknown-in new-packet-mark=unknown-in passthrough=no
+add action=return chain=qos-in
+add action=jump chain=forward dst-address-list=!private-lokal jump-target=qos-out src-address-list=private-lokal
+add action=jump chain=prerouting dst-address-list=!private-lokal jump-target=qos-out src-address-list=private-lokal
+add action=mark-packet chain=qos-out comment=vip-out new-packet-mark=vip-out passthrough=no protocol=icmp
+add action=mark-packet chain=qos-out comment=vip-out new-packet-mark=vip-out passthrough=no protocol=igmp
+add action=mark-packet chain=qos-out comment=vip-out new-packet-mark=vip-out passthrough=no port=53,5353 protocol=tcp
+add action=mark-packet chain=qos-out comment=vip-out new-packet-mark=vip-out passthrough=no port=53,5353 protocol=udp
+add action=mark-packet chain=qos-out comment=remote-out new-packet-mark=remote-out passthrough=no port=21,22,23,8291,5938,5900-5911,1701-1723,1914 protocol=tcp
+add action=mark-packet chain=qos-out comment=remote-out new-packet-mark=remote-out passthrough=no port=21,22,23,8291,5938,5900-5911,1701-1723,1914 protocol=udp
+add action=mark-packet chain=qos-out comment=patch-out new-packet-mark=patch-out passthrough=no port=12671-12675 protocol=tcp
+add action=mark-packet chain=qos-out comment=patch-out new-packet-mark=patch-out passthrough=no port=12671-12675 protocol=udp
+add action=mark-packet chain=qos-out comment=games-out dst-address-list=games new-packet-mark=games-out passthrough=no port=\
+    !21,22,23,80,81,88,5050,843,443,182,8777,1935,8000-8081,282 protocol=tcp
+add action=mark-packet chain=qos-out comment=games-out dst-address-list=games new-packet-mark=games-out passthrough=no port=\
+    !21,22,23,80,81,88,5050,843,443,182,8777,1935,8000-8081,282 protocol=udp
+add action=mark-packet chain=qos-out comment=patch-out dst-address-list=games new-packet-mark=patch-out passthrough=no
+add action=mark-packet chain=qos-out comment=googlevideo dst-address-list=googlevideoDOTcom new-packet-mark=googlevideo-out passthrough=no
+add action=mark-packet chain=qos-out comment=stream-out new-packet-mark=stream-out passthrough=no port=182,282,8777,1935 protocol=tcp
+add action=mark-packet chain=qos-out comment=stream-out new-packet-mark=stream-out passthrough=no port=182,282,8777,1935 protocol=udp
+add action=mark-packet chain=qos-out comment=stream-out dst-address-list=streaming new-packet-mark=stream-out passthrough=no
+add action=mark-packet chain=qos-out comment=rate-out connection-rate=512k-100M new-packet-mark=rate-out passthrough=no
+add action=mark-packet chain=qos-out comment=sosmed dst-address-list=sosmed new-packet-mark=sosmed-out passthrough=no port=80,81,88,443,5050-5060,8000-8081,843 protocol=\
+    tcp
+add action=mark-packet chain=qos-out comment=sosmed dst-address-list=sosmed new-packet-mark=sosmed-out passthrough=no port=80,81,88,443,5050-5060,8000-8081,843 protocol=\
+    udp
+add action=mark-packet chain=qos-out comment=browsing-out new-packet-mark=browsing-out passthrough=no port=80,81,88,443,5050-5060,8000-8081,843 protocol=tcp
+add action=mark-packet chain=qos-out comment=browsing-out new-packet-mark=browsing-out passthrough=no port=80,81,88,443,5050-5060,8000-8081,843 protocol=udp
+add action=mark-packet chain=qos-out comment=unknown-out new-packet-mark=unknown-out passthrough=no
+add action=return chain=qos-out
+
+#queue tree indihome 10mpbs
+/queue tree
+add max-limit=100M name=QUALITY-OF-SERVICE parent=global queue=default
+add max-limit=100M name=INCOMING parent=QUALITY-OF-SERVICE queue=default
+add limit-at=64k max-limit=100M name=I.01.VIP packet-mark=vip-in parent=INCOMING priority=1 queue=default
+add limit-at=1M max-limit=100M name=I.02.GAMES-ONLINE packet-mark=games-in parent=INCOMING priority=3 queue=default
+add limit-at=2M max-limit=10M name=I.999.NORMAL-PRIORITY parent=INCOMING queue=default
+add limit-at=100k max-limit=10M name=I.03.PATCH-GAMES packet-mark=patch-in parent=I.999.NORMAL-PRIORITY priority=5 queue=pcq-download-default
+add limit-at=100k max-limit=10M name=I.04.REMOTE packet-mark=remote-in parent=I.999.NORMAL-PRIORITY priority=5 queue=pcq-download-default
+add limit-at=100k max-limit=10M name=I.05.BROWSING packet-mark=browsing-in parent=I.999.NORMAL-PRIORITY priority=5 queue=pcq-download-default
+add limit-at=100k max-limit=10M name=I.06.SOSMED packet-mark=sosmed-in parent=I.999.NORMAL-PRIORITY priority=5 queue=pcq-download-default
+add limit-at=100k max-limit=10M name=I.07.GOOGLE-VIDEO packet-mark=googlevideo-in parent=I.999.NORMAL-PRIORITY priority=6 queue=pcq-download-default
+add limit-at=100k max-limit=10M name=I.08.STREAMING packet-mark=stream-in parent=I.999.NORMAL-PRIORITY priority=6 queue=pcq-download-default
+add limit-at=100k max-limit=10M name=I.09.CON-RATE packet-mark=rate-in parent=I.999.NORMAL-PRIORITY priority=7 queue=pcq-download-default
+add limit-at=100k max-limit=10M name=I.10.UNKNOWN packet-mark=unknown-in parent=I.999.NORMAL-PRIORITY queue=pcq-download-default
+add max-limit=100M name=OUTGOING parent=QUALITY-OF-SERVICE queue=default
+add limit-at=64k max-limit=100M name=O.01.VIP packet-mark=vip-out parent=OUTGOING priority=1 queue=default
+add limit-at=1M max-limit=100M name=O.02.GAMES-ONLINE packet-mark=games-out parent=OUTGOING priority=3 queue=default
+add limit-at=2M max-limit=3M name=O.999.NORMAL-PRIORITY parent=OUTGOING queue=default
+add limit-at=100k max-limit=3M name=O.03.PATCH-GAMES packet-mark=patch-out parent=O.999.NORMAL-PRIORITY priority=5 queue=pcq-upload-default
+add limit-at=100k max-limit=3M name=O.04.REMOTE packet-mark=remote-out parent=O.999.NORMAL-PRIORITY priority=5 queue=pcq-upload-default
+add limit-at=100k max-limit=3M name=O.05.BROWSING packet-mark=browsing-out parent=O.999.NORMAL-PRIORITY priority=5 queue=pcq-upload-default
+add limit-at=100k max-limit=3M name=O.06.SOSMED packet-mark=sosmed-out parent=O.999.NORMAL-PRIORITY priority=5 queue=pcq-upload-default
+add limit-at=100k max-limit=3M name=O.07.GOOGLE-VIDEO packet-mark=googlevideo-out parent=O.999.NORMAL-PRIORITY priority=6 queue=pcq-upload-default
+add limit-at=100k max-limit=3M name=O.08.STREAMING packet-mark=stream-out parent=O.999.NORMAL-PRIORITY priority=6 queue=pcq-upload-default
+add limit-at=100k max-limit=3M name=O.09.CON-RATE packet-mark=rate-out parent=O.999.NORMAL-PRIORITY priority=7 queue=pcq-upload-default
+add limit-at=100k max-limit=3M name=O.10.UNKNOWN packet-mark=unknown-out parent=O.999.NORMAL-PRIORITY queue=pcq-upload-default

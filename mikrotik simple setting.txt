@@ -1,0 +1,85 @@
+# address list ---> https://pastebin.com/raw/sfDm857i
+/ip firewall layer7-protocol
+add name=torrent1 regexp="^.+(Torrent|torrent)"
+add name=torrent2 regexp="^(bittorrent protocol|azver1\$|get /scrape\\\\\?info_hash=)|d1:ad2:id20:|87P\\)[RP]"
+add name=torrent3 regexp="^(\\x13bittorrent protocol|azver\\x01\$|get /scrape\\\?info_hash=get /announce\\\?info_hash=|get /client/bitcomet/|GET /data\\\?fid=)|d1:ad2:id20:|\\x08'7P\\)[RP]"
+add name=torrent4 regexp="^.*(get|GET).+(torrent|thepiratebay|isohunt|entertane|demonoid|btjunkie|mininova|flixflux|torrentz|vertor|h33t|btscene|bitunity|bittoxic|thunderbytes|entertane|zoozle|vcdq|bitnova|bitsoup|meganova|fulldls|btbot|flixflux|seedpeer|fenopy|gpirate|commonbits).*\$"
+
+
+# asusmsi wan = ether1-internet
+/ip firewall mangle
+add action=jump chain=forward in-interface=ether1-internet jump-target=download
+add action=mark-packet chain=download comment=icmp-dns-download new-packet-mark=icmp-dns-download passthrough=no protocol=icmp
+add action=mark-packet chain=download comment=icmp-dns-download new-packet-mark=icmp-dns-download passthrough=no protocol=tcp src-port=53,5353,123
+add action=mark-packet chain=download comment=icmp-dns-download new-packet-mark=icmp-dns-download passthrough=no protocol=udp src-port=53,5353,123
+add action=mark-packet chain=download comment=ggc-download new-packet-mark=ggc-download passthrough=no src-address-list=ggc-telkom
+add action=mark-packet chain=download comment=google-download new-packet-mark=google-download passthrough=no src-address-list=google
+add action=mark-packet chain=download comment=sosmed-download new-packet-mark=sosmed-download passthrough=no src-address-list=sosmed
+add action=mark-packet chain=download comment=browsing-download connection-rate=0-512k new-packet-mark=browsing-download passthrough=no protocol=tcp \
+    src-port=80,443
+add action=mark-packet chain=download comment=browsing-download connection-rate=0-512k new-packet-mark=browsing-download passthrough=no protocol=udp \
+    src-port=80,443
+add action=mark-packet chain=download comment=trafik-download new-packet-mark=trafik-download passthrough=no protocol=tcp src-port=\
+    4500,5000,5500-7100,9000,9091,3000-3200
+add action=mark-packet chain=download comment=trafik-download new-packet-mark=trafik-download passthrough=no protocol=udp src-port=\
+    4500,5000,5500-7100,9000,9091,3000-3200
+add action=mark-packet chain=download comment=trafik-download new-packet-mark=trafik-download passthrough=no protocol=tcp src-port=\
+    0-2000,5050,8777,8000-8999,5353,5938,8291,12671-12675,16800
+add action=mark-packet chain=download comment=trafik-download new-packet-mark=trafik-download passthrough=no protocol=udp src-port=\
+    0-2000,5050,8777,8000-8999,5353,5938,8291,12671-12675,16800
+add action=mark-packet chain=download comment=trafik-download layer7-protocol=torrent1 new-packet-mark=trafik-download passthrough=no
+add action=mark-packet chain=download comment=trafik-download layer7-protocol=torrent2 new-packet-mark=trafik-download passthrough=no
+add action=mark-packet chain=download comment=trafik-download layer7-protocol=torrent3 new-packet-mark=trafik-download passthrough=no
+add action=mark-packet chain=download comment=trafik-download layer7-protocol=torrent4 new-packet-mark=trafik-download passthrough=no
+add action=mark-packet chain=download comment=high-priority-download new-packet-mark=high-priority-download passthrough=no
+add action=return chain=download
+add action=jump chain=forward jump-target=upload out-interface=ether1-internet
+add action=mark-packet chain=upload comment=icmp-dns-upload new-packet-mark=icmp-dns-upload passthrough=no protocol=icmp
+add action=mark-packet chain=upload comment=icmp-dns-upload dst-port=53,5353,123 new-packet-mark=icmp-dns-upload passthrough=no protocol=tcp
+add action=mark-packet chain=upload comment=icmp-dns-upload dst-port=53,5353,123 new-packet-mark=icmp-dns-upload passthrough=no protocol=udp
+add action=mark-packet chain=upload comment=ggc-upload dst-address-list=ggc-telkom new-packet-mark=ggc-upload passthrough=no
+add action=mark-packet chain=upload comment=google-upload dst-address-list=google new-packet-mark=google-upload passthrough=no
+add action=mark-packet chain=upload comment=sosmed-upload dst-address-list=sosmed new-packet-mark=sosmed-upload passthrough=no
+add action=mark-packet chain=upload comment=browsing-upload connection-rate=0-500k dst-port=80,443 new-packet-mark=browsing-upload passthrough=no protocol=\
+    tcp
+add action=mark-packet chain=upload comment=browsing-upload connection-rate=0-500k dst-port=80,443 new-packet-mark=browsing-upload passthrough=no protocol=\
+    udp
+add action=mark-packet chain=upload comment=trafik-upload dst-port=4500,5000,5500-7100,9000,9091,3000-3200 new-packet-mark=trafik-upload passthrough=no \
+    protocol=tcp
+add action=mark-packet chain=upload comment=trafik-upload dst-port=4500,5000,5500-7100,9000,9091,3000-3200 new-packet-mark=trafik-upload passthrough=no \
+    protocol=udp
+add action=mark-packet chain=upload comment=trafik-upload dst-port=0-2000,5050,8777,8000-8999,5353,5938,8291,12671-12675,16800 new-packet-mark=trafik-upload \
+    passthrough=no protocol=tcp
+add action=mark-packet chain=upload comment=trafik-upload dst-port=0-2000,5050,8777,8000-8999,5353,5938,8291,12671-12675,16800 new-packet-mark=trafik-upload \
+    passthrough=no protocol=udp
+add action=mark-packet chain=upload comment=trafik-upload layer7-protocol=torrent1 new-packet-mark=trafik-upload passthrough=no
+add action=mark-packet chain=upload comment=trafik-upload layer7-protocol=torrent2 new-packet-mark=trafik-upload passthrough=no
+add action=mark-packet chain=upload comment=trafik-upload layer7-protocol=torrent3 new-packet-mark=trafik-upload passthrough=no
+add action=mark-packet chain=upload comment=trafik-upload layer7-protocol=torrent4 new-packet-mark=trafik-upload passthrough=no
+add action=mark-packet chain=upload comment=high-priority-upload new-packet-mark=high-priority-upload passthrough=no
+add action=return chain=upload
+
+
+
+
+/queue tree
+add max-limit=1G name=A.DOWNLOAD parent=global queue=default
+add limit-at=64k max-limit=100M name=A.1.ICMP-DNS packet-mark=icmp-dns-download parent=A.DOWNLOAD priority=1 queue=default
+add limit-at=10M max-limit=100M name=A.2.HIGH-PRIORITY packet-mark=high-priority-download parent=A.DOWNLOAD priority=3 queue=default
+add limit-at=80M max-limit=100M name=A.3.TRAFIK parent=A.DOWNLOAD queue=pcq-download-default
+add limit-at=5M max-limit=100M name=A.3.1.BROWSING packet-mark=browsing-download parent=A.3.TRAFIK priority=5 queue=default
+add limit-at=5M max-limit=100M name=A.3.2.GGC packet-mark=ggc-download parent=A.3.TRAFIK priority=5 queue=default
+add limit-at=5M max-limit=100M name=A.3.3.SOSMED packet-mark=sosmed-download parent=A.3.TRAFIK priority=6 queue=default
+add limit-at=5M max-limit=100M name=A.3.4.GOOGLE packet-mark=google-download parent=A.3.TRAFIK priority=7 queue=default
+add limit-at=5M max-limit=100M name=A.3.5.UNPRIORITY packet-mark=trafik-download parent=A.3.TRAFIK queue=default
+
+/queue tree
+add max-limit=1G name=B.UPLOAD parent=global queue=default
+add limit-at=64k max-limit=100M name=B.1.ICMP-DNS packet-mark=icmp-dns-upload parent=B.UPLOAD priority=1 queue=default
+add limit-at=10M max-limit=100M name=B.2.HIGH-PRIORITY packet-mark=high-priority-upload parent=B.UPLOAD priority=3 queue=default
+add limit-at=80M max-limit=100M name=B.3.TRAFIK parent=B.UPLOAD queue=pcq-upload-default
+add limit-at=5M max-limit=100M name=B.3.1.BROWSING packet-mark=browsing-upload parent=B.3.TRAFIK priority=5 queue=default
+add limit-at=5M max-limit=100M name=B.3.2.GGC packet-mark=ggc-upload parent=B.3.TRAFIK priority=5 queue=default
+add limit-at=5M max-limit=100M name=B.3.3.SOSMED packet-mark=sosmed-upload parent=B.3.TRAFIK priority=6 queue=default
+add limit-at=5M max-limit=100M name=B.3.4.GOOGLE packet-mark=google-upload parent=B.3.TRAFIK priority=7 queue=default
+add limit-at=5M max-limit=100M name=B.3.5.UNPRIORITY packet-mark=trafik-upload parent=B.3.TRAFIK queue=default

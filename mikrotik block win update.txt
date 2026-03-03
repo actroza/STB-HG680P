@@ -1,0 +1,10 @@
+/ip firewall raw
+add chain=prerouting   action=drop  content=update.microsoft.com comment="Blocking Windows Update"
+add chain=prerouting   action=drop  content=download.microsoft.com 
+add chain=prerouting   action=drop  content=download.windowsupdate.com 
+add chain=prerouting   action=drop  content=windowsupdate.com 
+add chain=prerouting   action=drop  content=wustat.windows.com 
+add chain=prerouting   action=drop  content=ntservicepack.microsoft.com 
+add chain=prerouting   action=drop  content=stats.microsoft.com 
+add chain=prerouting   action=drop  content=wustat.windows.com 
+add chain=prerouting   action=drop  content=windowsupdate.microsoft.com

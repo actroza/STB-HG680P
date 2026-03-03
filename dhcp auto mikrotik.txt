@@ -1,0 +1,9 @@
+:local parent [/queue simple find name=HOTSPOT]
+:local network "172.16.0.0/16"
+:local queueName "HOTSPOT- $leaseActMAC";
+:if ([:len $parent] = 0) do={/queue simple add name=HOTSPOT max-limit=5000k/800000k target="$network" packet-marks=no-mark}
+:if ($leaseBound = "1") do={
+/queue simple add name=$queueName target=($leaseActIP . "/32") max-limit=1000k/10000k burst-limit=3000k/10000k burst-time=8/8 parent=HOTSPOT;
+} else={
+/queue simple remove $queueName
+}

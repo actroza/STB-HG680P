@@ -1,0 +1,75 @@
+:log warning "PPPOE $user login kembali.";
+
+:local nama "$user";
+:local ips [/ppp active get [find name=$nama] address];
+:local un [/ppp secret get [find name=$nama] comment];
+:local pw [/ppp secret get [find name=$nama] password];
+:local serv [/ppp secret get [find name=$nama] service];
+:local profile [/ppp secret get [find name=$nama] profile];
+:local caller [/ppp active get [find name=$nama] caller-id];
+:local date "$[/system clock get date] $[/system clock get time]";
+:local secret [/ppp secret print count];
+:local status value="";
+:foreach pppuser in=[/ppp secret find ] do={
+ :local pppname [/ppp secret get $pppuser name]
+ :do {
+  :local tmp [/ppp active get [find where name="$pppname"]]
+ } on-error={
+  ##:put $pppname
+  :set status value=($status.$pppname.",%0A")
+ }
+};
+
+:local kodeprofile [/ppp profile get [find name=$profile] comment];
+
+:local hitung [:len [/system script find where name=$nama]];
+:if ( $hitung = 0 ) do={
+/system script add name=$nama source="0" comment="CEK TOTAL GANGGUAN";
+};
+
+:local getjumlah [:put ([/system script get [find name=$nama] source] + 1)];
+[/system script set source=$getjumlah "$nama"];
+
+:local active [/ppp active print count]; 
+:local terputus ($secret - $active)
+/tool fetch http-method=post http-data="text=\E2\9C\85 *TERHUBUNG KEMBALI*
+============================
+\E2\8F\B0 *$date*
+============================
+\F0\9F\93\8C *INFO LAYANAN*
+Nama 	  : *$un*
+No HP 	  : *$pw*
+Paket     : *$kodeprofile*
+Kecepatan : *$profile*
+Tagihan   : *Rp.50.000,-*
+
+\F0\9F\94\90 *INFO PERANGKAT*
+Username : *$nama*
+Layanan  : *$serv*
+IP 		 : *$ips*
+MAC 	 : *$caller*
+
+*STATUS GANGGUAN*
+\F0\9F\93\B4 Jmlh Gangguan : *$[/system script get [find name=$nama] source]x Terputus*
+============================
+*$secret* Total Client
+*$active* Total Active
+============================
+User Terputus *($terputus)*:
+*$status*
+_Powered by,_
+*Arniza Network*" url="https://api.telegram.org/bot6783242053:AAFFwik8G9oQx6pDrFyIsQv7NWCoCpKU6gk/sendMessage?chat_id=1498973279&parse_mode=markdown" mode=https keep-result=no http-header-field="Content-Type: application/x-www-form-urlencoded; charset=UTF-8, User-Agent: Firefox";
+
+
+
+
+
+
+:local bot "6783242053:AAFFwik8G9oQx6pDrFyIsQv7NWCoCpKU6gk";
+:local chat "1498973279";
+:local lastdisc [/ppp secret get [find name=$user] last-disconnect-reason];
+:local lastlogout [/ppp secret get [find name=$user] last-logged-out];
+:local lastcall [/ppp secret get [find name=$user] last-caller-id];
+:local active [/ppp active print count];
+:local datetime "Tanggal: $[/system clock get date] %0AJam: $[/system clock get time]";
+/tool fetch url="https://api.telegram.org/bot$bot/sendMessage\?chat_id=$chat&text=\E2\9D\8CPPPOE-LOGOUT %0A$datetime%0AUser: $user%0ALast Disconnect Reason: $lastdisc %0ALast Logout: $lastlogout %0ALast MAC: $lastcall %0ATotal active: $active Client" keep-result=no;

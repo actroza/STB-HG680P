@@ -1,0 +1,16 @@
+to remove dev home after update.
+
+Paste this command to Powershell
+
+Weather:
+Get-AppxPackage -all *Client.WebExperience* | Remove-AppxPackage -AllUsers
+
+Teams:
+Get-AppxPackage -all *Teams* | Remove-AppxPackage -AllUsers
+
+Dev Home:
+Get-AppxPackage -all *Windows.DevHome* | Remove-AppxPackage -AllUsers
+
+Cross Devices:
+Get-AppxPackage -all *CrossDevice* | Remove-AppxPackage -AllUsers
+(you can remove if you don't want it)

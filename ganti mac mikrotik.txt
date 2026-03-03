@@ -1,0 +1,3 @@
+2C-4D-54-4C-CA-99
+00:04:0F:F1:35:1E
+/interface ethernet set ether4 mac-address=2C-4D-54-4C-CA-99

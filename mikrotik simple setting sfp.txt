@@ -1,0 +1,999 @@
+/ip firewall address-list
+add address=0.0.0.0/8 list=private-lokal
+add address=10.0.0.0/8 list=private-lokal
+add address=100.64.0.0/10 list=private-lokal
+add address=127.0.0.0/8 list=private-lokal
+add address=169.254.0.0/16 list=private-lokal
+add address=172.16.0.0/12 list=private-lokal
+add address=192.0.0.0/24 list=private-lokal
+add address=192.0.2.0/24 list=private-lokal
+add address=192.168.0.0/16 list=private-lokal
+add address=198.18.0.0/15 list=private-lokal
+add address=198.51.100.0/24 list=private-lokal
+add address=203.0.113.0/24 list=private-lokal
+add address=224.0.0.0/3 list=private-lokal
+add address=118.98.0.0/17 list=ggc-telkom
+add address=118.97.0.0/16 list=ggc-telkom
+add address=216.239.32.0/19 list=ggc-telkom
+add address=216.58.192.0/19 list=ggc-telkom
+add address=172.217.0.0/16 list=ggc-telkom
+add address=74.125.0.0/16 list=ggc-telkom
+add address=31.13.24.0/21 comment="Facebook Ireland" list=sosmed
+add address=31.13.64.0/18 comment="Facebook Ireland" list=sosmed
+add address=31.13.64.0/19 comment="Facebook Ireland" list=sosmed
+add address=31.13.64.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.65.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.66.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.67.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.68.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.69.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.70.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.71.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.72.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.73.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.74.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.75.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.76.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.78.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.80.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.81.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.82.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.83.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.84.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.85.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.86.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.87.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.90.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.91.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.92.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.94.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.95.0/24 comment="Facebook Ireland" list=sosmed
+add address=31.13.96.0/19 comment="Facebook Ireland" list=sosmed
+add address=45.64.40.0/22 comment="Facebook Singapore Pte Ltd. Singapore" \
+    list=sosmed
+add address=66.220.144.0/20 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=66.220.144.0/21 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=66.220.152.0/21 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=69.63.176.0/20 comment="Facebook, Inc. United States" list=sosmed
+add address=69.63.176.0/21 comment="Facebook, Inc. United States" list=sosmed
+add address=69.63.184.0/21 comment="Facebook, Inc. United States" list=sosmed
+add address=69.171.224.0/19 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=69.171.224.0/20 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=69.171.239.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=69.171.240.0/20 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=69.171.255.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=74.119.76.0/22 comment="Facebook, Inc. United States" list=sosmed
+add address=103.4.96.0/22 comment=" Temasek Avenue Singapore" list=sosmed
+add address=157.240.0.0/17 comment="Facebook, Inc. United States" list=sosmed
+add address=157.240.1.0/24 comment="Facebook, Inc. United States" list=sosmed
+add address=157.240.2.0/24 comment="Facebook, Inc. United States" list=sosmed
+add address=157.240.3.0/24 comment="Facebook, Inc. United States" list=sosmed
+add address=157.240.6.0/24 comment="Facebook, Inc. United States" list=sosmed
+add address=157.240.7.0/24 comment="Facebook, Inc. United States" list=sosmed
+add address=157.240.8.0/24 comment="Facebook, Inc. United States" list=sosmed
+add address=157.240.9.0/24 comment="Facebook, Inc. United States" list=sosmed
+add address=157.240.10.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=157.240.11.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=157.240.12.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=157.240.13.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=157.240.14.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=157.240.15.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=157.240.16.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=157.240.18.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=157.240.20.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=157.240.21.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=157.240.22.0/24 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=173.252.64.0/19 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=173.252.88.0/21 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=173.252.96.0/19 comment="Facebook, Inc. United States" list=\
+    sosmed
+add address=179.60.192.0/22 comment="Edge Network Services Ltd United States" \
+    list=sosmed
+add address=179.60.192.0/24 comment="Edge Network Services Ltd United States" \
+    list=sosmed
+add address=179.60.193.0/24 comment="Edge Network Services Ltd United States" \
+    list=sosmed
+add address=179.60.195.0/24 comment="Edge Network Services Ltd United States" \
+    list=sosmed
+add address=185.60.216.0/22 comment="Facebook Ireland" list=sosmed
+add address=185.60.216.0/24 comment="Facebook Ireland" list=sosmed
+add address=185.60.218.0/24 comment="Facebook Ireland" list=sosmed
+add address=185.60.219.0/24 comment="Facebook Ireland" list=sosmed
+add address=204.15.20.0/22 comment="Facebook, Inc. United States" list=sosmed
+add address=64.63.0.0/18 comment="MoPub, Inc. United States" list=sosmed
+add address=69.195.160.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.162.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.163.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.164.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.165.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.166.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.168.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.169.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.171.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.172.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.173.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.175.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.176.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.177.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.178.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.179.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.180.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.181.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.182.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.184.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.185.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.186.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.187.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.188.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.189.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.190.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=69.195.191.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=103.252.112.0/23 comment=\
+    "60 Robinson Road, #11-02 BEA Building, Singapore 068892. Singapore" \
+    list=sosmed
+add address=103.252.114.0/23 comment=\
+    "60 Robinson Road, #11-02 BEA Building, Singapore 068892. Singapore" \
+    list=sosmed
+add address=104.244.40.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=104.244.41.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=104.244.42.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=104.244.43.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=104.244.44.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=104.244.45.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=104.244.46.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=104.244.47.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=185.45.5.0/24 comment="Twitter International Company Ireland" \
+    list=sosmed
+add address=185.45.6.0/23 comment="Twitter International Company Ireland" \
+    list=sosmed
+add address=188.64.224.0/24 comment="Heron SAS France" list=sosmed
+add address=188.64.225.0/24 comment="Heron SAS France" list=sosmed
+add address=188.64.226.0/23 comment="Heron SAS France" list=sosmed
+add address=188.64.226.0/24 comment="Heron SAS France" list=sosmed
+add address=188.64.227.0/24 comment="Heron SAS France" list=sosmed
+add address=188.64.228.0/24 comment="Heron SAS France" list=sosmed
+add address=188.64.229.0/24 comment="Heron SAS France" list=sosmed
+add address=192.44.69.0/24 comment="Crashlytics, Inc United States" list=\
+    sosmed
+add address=192.133.76.0/22 comment="Twitter Inc. United States" list=sosmed
+add address=192.133.76.0/23 comment="Twitter Inc. United States" list=sosmed
+add address=199.16.156.0/22 comment="Twitter Inc. United States" list=sosmed
+add address=199.16.156.0/23 comment="Twitter Inc. United States" list=sosmed
+add address=199.59.148.0/22 comment="Twitter Inc. United States" list=sosmed
+add address=199.96.56.0/23 comment="Twitter Inc. United States" list=sosmed
+add address=199.96.56.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=199.96.57.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=199.96.58.0/23 comment="Twitter Inc. United States" list=sosmed
+add address=199.96.60.0/23 comment="Twitter Inc. United States" list=sosmed
+add address=199.96.60.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=199.96.61.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=199.96.62.0/23 comment="Twitter Inc. United States" list=sosmed
+add address=202.160.128.0/24 comment=\
+    "Twitter Asia Pacific Pte. Ltd. Singapore" list=sosmed
+add address=202.160.129.0/24 comment=\
+    "Twitter Asia Pacific Pte. Ltd. Singapore" list=sosmed
+add address=202.160.130.0/24 comment=\
+    "Twitter Asia Pacific Pte. Ltd. Singapore" list=sosmed
+add address=202.160.131.0/24 comment=\
+    "Twitter Asia Pacific Pte. Ltd. Singapore" list=sosmed
+add address=209.237.192.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.193.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.194.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.195.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.196.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.197.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.198.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.199.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.200.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.201.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.204.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.205.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.206.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.207.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.208.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.209.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.210.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.211.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.212.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.213.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.214.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.215.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.216.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.217.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.218.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.219.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.220.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.221.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.222.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=209.237.223.0/24 comment="Twitter Inc. United States" list=sosmed
+add address=whatsapp.com comment=whatsapp list=sosmed
+add address=whatsapp.net comment=whatsapp list=sosmed
+add address=instagram.com comment=instagram list=sosmed
+add address=216.240.136.162 comment="Lowerping - US West - Panther 1" list=\
+    games
+add address=216.240.136.167 comment="Lowerping - US West - Panther 6" list=\
+    games
+add address=94.75.208.164 comment="Lowerping - Europe - Netherlands 1" list=\
+    games
+add address=62.212.91.21 comment="Lowerping - Europe - Netherlands 2" list=\
+    games
+add address=206.127.144.0/20 comment="GW2 - ArenaNet (NC Interactive)" list=\
+    games
+add address=12.129.193.0/24 comment=WoW list=games
+add address=12.129.222.0/23 comment=WoW list=games
+add address=12.129.225.0/24 comment=WoW list=games
+add address=12.129.228.0/24 comment=WoW list=games
+add address=12.129.233.0/24 comment=WoW list=games
+add address=12.129.252.0/23 comment=WoW list=games
+add address=63.241.255.0/24 comment=WoW list=games
+add address=72.5.213.0/24 comment=WoW list=games
+add address=80.239.149.0/24 comment=WoW list=games
+add address=80.239.179.0/24 comment=WoW list=games
+add address=80.239.181.0/24 comment=WoW list=games
+add address=80.239.185.0/24 comment=WoW list=games
+add address=80.239.233.0/24 comment=WoW list=games
+add address=192.12.244.0/24 comment=WoW list=games
+add address=195.12.246.0/24 comment=WoW list=games
+add address=199.107.6.0/23 comment=WoW list=games
+add address=199.107.24.0/23 comment=WoW list=games
+add address=206.16.118.0/23 comment=WoW list=games
+add address=206.16.147.0/24 comment=WoW list=games
+add address=206.18.148.0/23 comment=WoW list=games
+add address=206.18.98.0/23 comment=WoW list=games
+add address=206.16.235.0/24 comment=WoW list=games
+add address=206.17.111.0/24 comment=WoW list=games
+add address=213.248.123.0/24 comment=WoW list=games
+add address=213.248.127.0/24 comment=WoW list=games
+add address=202.9.66.0/23 comment=SC2 list=games
+add address=12.129.254.0/23 comment=SC2 list=games
+add address=12.129.206.0/24 comment=SC2 list=games
+add address=12.129.242.0/24 comment="Diablo III" list=games
+add address=12.130.245.0/24 comment="Diablo III" list=games
+add address=12.130.244.0/24 comment="Diablo III" list=games
+add address=12.130.246.0/24 comment="Diablo III" list=games
+add address=63.150.138.0/24 comment="Dota 2" list=games
+add address=103.10.124.0/24 comment="Dota 2" list=games
+add address=103.10.125.0/24 comment="Dota 2" list=games
+add address=103.28.54.0/23 comment="Dota 2" list=games
+add address=146.66.152.0/23 comment="Dota 2" list=games
+add address=146.66.154.0/24 comment="Dota 2" list=games
+add address=146.66.155.0/24 comment="Dota 2" list=games
+add address=146.66.156.0/23 comment="Dota 2" list=games
+add address=146.66.158.0/23 comment="Dota 2" list=games
+add address=185.25.180.0/23 comment="Dota 2" list=games
+add address=185.25.182.0/24 comment="Dota 2" list=games
+add address=192.69.96.0/22 comment="Dota 2" list=games
+add address=205.196.6.0/24 comment="Dota 2" list=games
+add address=208.64.200.0/24 comment="Dota 2" list=games
+add address=208.64.201.0/24 comment="Dota 2" list=games
+add address=208.64.202.0/24 comment="Dota 2" list=games
+add address=208.64.203.0/24 comment="Dota 2" list=games
+add address=208.78.164.0/22 comment="Dota 2" list=games
+add address=216.111.123.0/24 comment="Dota 2" list=games
+add address=31.186.224.0/24 comment="LoL Europe" list=games
+add address=31.186.226.0/24 comment="LoL Europe" list=games
+add address=64.7.194.0/24 comment="LoL Europe" list=games
+add address=95.172.65.0/24 comment="LoL Europe" list=games
+add address=95.172.70.0/24 comment="LoL Europe" list=games
+add address=66.150.148.0/24 comment="LoL EU-NE" list=games
+add address=192.64.168.0/24 comment="LoL NA" list=games
+add address=192.64.169.0/24 comment="LoL NA" list=games
+add address=192.64.170.0/24 comment="LoL NA" list=games
+add address=216.133.234.0/24 comment="LoL NA" list=games
+add address=59.100.95.128/25 comment="LoL Oceania" list=games
+add address=216.240.145.9 comment="Lowerping - US West - Panther 2" list=\
+    games
+add address=64.69.36.224 comment="Lowerping - US West - Panther 3" list=games
+add address=208.70.75.171 comment="Lowerping - US West - Panther 4" list=\
+    games
+add address=208.70.78.93 comment="Lowerping - US West - Panther 5" list=games
+add address=64.56.65.9 comment="Lowerping - US West - Tiger 1" list=games
+add address=74.222.8.249 comment="Lowerping - US West - Tiger 2" list=games
+add address=216.18.198.2 comment="Lowerping - US West - Fox 1" list=games
+add address=173.231.26.242 comment="Lowerping - US West - Fox 2" list=games
+add address=66.212.28.128 comment="Lowerping - US West - Lion A1" list=games
+add address=66.63.191.237 comment="Lowerping - US West - Lion A2" list=games
+add address=72.11.142.216 comment="Lowerping - US West - Lion B1" list=games
+add address=72.11.142.217 comment="Lowerping - US West - Lion B2" list=games
+add address=96.44.172.186 comment="Lowerping - US West - Lion C1" list=games
+add address=96.44.177.26 comment="Lowerping - US West - Lion C2" list=games
+add address=96.44.177.27 comment="Lowerping - US West - Lion D1" list=games
+add address=72.11.142.218 comment="Lowerping - US West - Lion D2" list=games
+add address=64.120.10.178 comment="Lowerping - US West - Panda 1" list=games
+add address=72.51.46.93 comment="Lowerping - US West - Rhino 1" list=games
+add address=173.245.68.180 comment="Lowerping - US West - Squid 1" list=games
+add address=173.245.68.178 comment="Lowerping - US West - Squid 2" list=games
+add address=8.17.252.162 comment="Lowerping - US West - Koala 1" list=games
+add address=8.17.252.163 comment="Lowerping - US West - Koala 2" list=games
+add address=50.23.65.37 comment="Lowerping - US West - Salmon 1" list=games
+add address=174.127.96.124 comment="Lowerping - US West - Salmon 2" list=\
+    games
+add address=174.127.96.127 comment="Lowerping - US West - Salmon 3" list=\
+    games
+add address=66.109.20.100 comment="Lowerping - US East - Cobra 1" list=games
+add address=66.199.235.194 comment="Lowerping - US East - Otter 1" list=games
+add address=72.9.100.90 comment="Lowerping - US East - Otter 2" list=games
+add address=173.208.45.82 comment="Lowerping - US East - Spider 1" list=games
+add address=69.162.127.98 comment="Lowerping - US Central - Frog 1" list=\
+    games
+add address=174.133.108.202 comment="Lowerping - US Central - Tadpole 1" \
+    list=games
+add address=174.34.132.50 comment="Lowerping - US Central - Toad 1" list=\
+    games
+add address=70.32.43.122 comment="Lowerping - Chicago - Macaw 1" list=games
+add address=184.154.38.138 comment="Lowerping - Chicago - Jaguar 1" list=\
+    games
+add address=78.129.220.51 comment="Lowerping - Europe - London 1" list=games
+add address=188.138.24.38 comment="Lowerping - Europe - Germany 1" list=games
+add address=85.10.193.111 comment="Lowerping - Europe - Germany 3" list=games
+add address=91.191.144.94 comment="Lowerping - Europe - Paris 1" list=games
+add address=46.21.207.116 comment="Lowerping - Europe - Paris 2" list=games
+add address=159.153.0.0/16 comment="SWTOR - USA/EUROPE" list=games
+add address=64.25.32.0/20 comment="GW2 - ArenaNet (NC Interactive)" list=\
+    games
+add address=206.82.192.0/19 comment=seal-online list=games
+add address=45.121.184.0/23 comment=valve list=games
+add address=45.121.186.0/23 comment=valve list=games
+add address=153.254.86.0/24 comment=valve list=games
+add address=155.133.240.0/23 comment=valve list=games
+add address=155.133.242.0/23 comment=valve list=games
+add address=155.133.244.0/24 comment=valve list=games
+add address=155.133.245.0/24 comment=valve list=games
+add address=162.254.192.0/24 comment=valve list=games
+add address=162.254.193.0/24 comment=valve list=games
+add address=162.254.194.0/23 comment=valve list=games
+add address=162.254.196.0/24 comment=valve list=games
+add address=162.254.197.0/24 comment=valve list=games
+add address=162.254.198.0/24 comment=valve list=games
+add address=162.254.199.0/24 comment=valve list=games
+add address=185.25.183.0/24 comment=valve list=games
+add address=205.185.194.0/24 comment=valve list=games
+add address=203.89.146.0/23 comment=gemscool.co.id list=games
+add address=122.102.52.0/24 comment=megaxus.com list=games
+add address=182.16.248.0/22 comment=netmarble.co.id list=games
+add address=202.93.16.0/20 comment=lytogame.com list=games
+add address=122.102.53.0/24 comment=megaxus.com list=games
+add address=122.102.54.0/24 comment=megaxus.com list=games
+add address=122.102.48.0/24 comment=megaxus.com list=games
+add address=122.102.49.0/24 comment=megaxus.com list=games
+add address=122.102.50.0/24 comment=megaxus.com list=games
+add address=122.102.51.0/24 comment=megaxus.com list=games
+add address=49.50.4.0/22 comment=pt.kreon list=games
+add address=103.18.34.0/23 comment="gstation indonesia" list=games
+add address=103.31.110.0/23 comment="gstation indonesia" list=games
+add address=103.247.244.0/23 comment=netmarble.co.id list=games
+add address=103.249.58.0/23 comment=netmarble.co.id list=games
+add address=103.253.106.0/23 comment=netmarble.co.id list=games
+add address=103.254.126.0/23 comment=netmarble.co.id list=games
+add address=182.16.240.0/22 comment=interlink list=games
+add address=182.16.244.0/22 comment=interlink list=games
+add address=182.16.252.0/22 comment=interlink list=games
+add address=202.12.75.0/24 comment=interlink list=games
+add address=202.43.72.0/23 comment=interlink list=games
+add address=202.43.74.0/23 comment=interlink list=games
+add address=202.70.134.0/23 comment=interlink list=games
+add address=203.171.221.0/24 comment=interlink list=games
+add address=203.209.190.0/24 comment=interlink list=games
+add address=43.252.72.0/24 comment=PTHipernetIndodata list=games
+add address=43.252.73.0/24 comment=PTHipernetIndodata list=games
+add address=43.252.74.0/24 comment=PTHipernetIndodata list=games
+add address=43.252.75.0/24 comment=PTHipernetIndodata list=games
+add address=103.10.60.0/24 comment=PTHipernetIndodata list=games
+add address=103.10.61.0/24 comment=PTHipernetIndodata list=games
+add address=103.10.62.0/23 comment=PTHipernetIndodata list=games
+add address=103.10.62.0/24 comment=PTHipernetIndodata list=games
+add address=103.10.63.0/24 comment=PTHipernetIndodata list=games
+add address=114.129.16.0/24 comment=PTHipernetIndodata list=games
+add address=114.129.17.0/24 comment=PTHipernetIndodata list=games
+add address=114.129.19.0/24 comment=PTHipernetIndodata list=games
+add address=114.129.20.0/24 comment=PTHipernetIndodata list=games
+add address=114.129.21.0/24 comment=PTHipernetIndodata list=games
+add address=114.129.22.0/24 comment=PTHipernetIndodata list=games
+add address=114.129.23.0/24 comment=PTHipernetIndodata list=games
+add address=120.29.152.0/21 comment=PTHipernetIndodata list=games
+add address=120.29.152.0/24 comment=PTHipernetIndodata list=games
+add address=120.29.153.0/24 comment=PTHipernetIndodata list=games
+add address=120.29.155.0/24 comment=PTHipernetIndodata list=games
+add address=120.29.156.0/24 comment=PTHipernetIndodata list=games
+add address=120.29.157.0/24 comment=PTHipernetIndodata list=games
+add address=120.29.158.0/24 comment=PTHipernetIndodata list=games
+add address=120.29.159.0/24 comment=PTHipernetIndodata list=games
+add address=122.102.40.0/21 comment=PTHipernetIndodata list=games
+add address=122.102.40.0/24 comment=PTHipernetIndodata list=games
+add address=122.102.41.0/24 comment=PTHipernetIndodata list=games
+add address=122.102.43.0/24 comment=PTHipernetIndodata list=games
+add address=122.102.44.0/24 comment=PTHipernetIndodata list=games
+add address=122.102.45.0/24 comment=PTHipernetIndodata list=games
+add address=122.102.47.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.96.0/20 comment=PTHipernetIndodata list=games
+add address=180.178.96.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.97.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.98.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.99.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.100.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.102.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.103.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.104.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.106.0/24 comment=InternetServiceProvider list=games
+add address=180.178.107.0/24 comment=InternetServiceProvider list=games
+add address=180.178.108.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.109.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.110.0/24 comment=PTHipernetIndodata list=games
+add address=180.178.111.0/24 comment=PTHipernetIndodata list=games
+add address=202.93.224.0/24 comment=PTHipernetIndodata list=games
+add address=202.93.225.0/24 comment=PTHipernetIndodata list=games
+add address=203.176.176.0/24 comment=PTHipernetIndodata list=games
+add address=203.176.177.0/24 comment=PTHipernetIndodata list=games
+add address=203.176.178.0/24 comment=PTHipernetIndodata list=games
+add address=27.0.196.0/24 comment=NSCGarena list=games
+add address=27.0.197.0/24 comment=NSCGarena list=games
+add address=27.0.198.0/24 comment=NSCGarena list=games
+add address=27.0.199.0/24 comment=NSCGarena list=games
+add address=43.252.184.0/22 comment=garena.co.id list=games
+add address=103.248.56.0/22 comment=garena.co.id list=games
+add address=202.73.16.0/21 comment=garena.co.id list=games
+add address=122.11.128.0/24 comment=garena-int list=games
+add address=203.116.0.0/16 comment=garena-int list=games
+add address=203.117.0.0/16 comment=garena-int list=games
+add address=203.118.0.0/18 comment=garena-int list=games
+add address=112.121.148.0/24 comment=garena-int list=games
+add address=112.121.144.0/20 comment=garena-int list=games
+add address=112.121.128.0/19 comment=garena-int list=games
+add address=125.5.12.0/24 comment=garena-int list=games
+add address=111.223.32.0/20 comment=garena-int list=games
+add address=122.11.128.0/18 comment=garena-int list=games
+add address=43.251.112.0/24 comment=cabal list=games
+add address=72.20.0.0/18 comment=us list=games
+add address=69.60.96.0/19 comment=us list=games
+add address=216.176.192.0/20 comment=us list=games
+add address=67.210.208.0/22 comment=us list=games
+add address=203.118.0.0/18 comment=sg list=asia
+add address=203.117.0.0/16 comment=sg list=asia
+add address=203.116.0.0/16 comment=sg list=asia
+add address=125.5.12.0/24 comment=sg list=asia
+add address=122.11.128.0/18 comment=sg list=asia
+add address=122.11.128.0/24 comment=sg list=asia
+add address=112.121.148.0/24 comment=sg list=asia
+add address=112.121.144.0/20 comment=sg list=asia
+add address=112.121.128.0/19 comment=sg list=asia
+add address=111.223.32.0/20 comment=sg list=asia
+add address=72.20.0.0/18 comment=us list=usa
+add address=69.60.96.0/19 comment=us list=usa
+add address=216.176.192.0/20 comment=us list=usa
+add address=67.210.208.0/22 comment=us list=usa
+add address=143.137.146.0/24 comment=Peru list=games
+add address=155.133.238.0/24 comment="Valve Corporation Germany" list=games
+add address=155.133.239.0/24 comment="Valve Corporation Germany" list=games
+add address=155.133.246.0/23 comment="Valve Corporation Germany" list=games
+add address=155.133.248.0/24 comment="Valve Corporation Germany" list=games
+add address=155.133.249.0/24 comment="Valve Corporation Germany" list=games
+add address=155.133.250.0/23 comment="Valve Corporation Germany" list=games
+add address=155.133.250.0/24 comment="Valve Corporation Germany" list=games
+add address=155.133.251.0/24 comment="Valve Corporation Germany" list=games
+add address=155.133.252.0/24 comment="Valve Corporation Germany" list=games
+add address=155.133.254.0/24 comment="Valve Corporation Germany" list=games
+add address=190.217.33.0/24 comment="IMPSAT FIBER NETWORKS INC Argentina" \
+    list=games
+add address=202.43.160.0/20 comment=Lyto list=games
+add address=8.0.0.0/8 comment="Level 3 Communication" list=games
+add address=8.0.0.0/9 comment="Level 3 Communication" list=games
+add address=8.31.100.0/22 comment="Nexon America Inc" list=games
+add address=174.36.64.0/18 comment="SoftLayer Technologies Inc." list=games
+add address=8.31.100.0/23 comment="Nexon America Inc" list=games
+add address=103.8.56.0/24 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=103.8.57.0/24 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=103.8.58.0/23 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=103.8.58.0/24 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=103.8.59.0/24 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=110.93.12.0/23 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=110.93.12.0/24 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=110.93.13.0/24 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=110.93.14.0/23 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=110.93.14.0/24 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=110.93.15.0/24 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=116.212.98.0/23 comment="PT. Solusi Lintas Data Indonesia" list=\
+    games
+add address=116.212.98.0/24 comment="PT. Solusi Lintas Data Indonesia" list=\
+    games
+add address=116.212.99.0/24 comment="PT. Solusi Lintas Data Indonesia" list=\
+    games
+add address=202.43.116.0/23 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=202.43.116.0/24 comment="PT Prime Link Communication Indonesia" \
+    list=games
+add address=202.43.117.0/24 comment="PT Prime Link Communication" list=games
+add address=155.133.253.0/24 comment="Valve Corporation Germany" list=games
+add address=23.20.0.0/15 comment="Amazon.com, Inc.United States" list=games
+add address=23.22.0.0/15 comment="Amazon.com, Inc.United States" list=games
+add address=34.192.0.0/12 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=50.16.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=50.17.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=50.19.0.0/17 comment="Amazon.com, Inc.United States" list=games
+add address=50.19.128.0/17 comment="Amazon.com, Inc.United States" list=games
+add address=52.0.0.0/15 comment="Amazon Technologies Inc.United States" list=\
+    games
+add address=52.2.0.0/15 comment="Amazon Technologies Inc.United States" list=\
+    games
+add address=52.4.0.0/14 comment="Amazon Technologies Inc.United States" list=\
+    games
+add address=52.6.0.0/17 comment="Amazon United States" list=games
+add address=52.6.128.0/17 comment="Amazon United States" list=games
+add address=52.20.0.0/14 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=52.44.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=52.45.0.0/17 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=52.45.128.0/17 comment="Amazon United States" list=games
+add address=52.54.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=52.70.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=52.72.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=52.72.0.0/17 comment="Amazon United States" list=games
+add address=52.72.128.0/17 comment="Amazon United States" list=games
+add address=52.86.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=52.90.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=52.95.245.0/24 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=52.200.0.0/13 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.80.0.0/14 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.84.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.86.0.0/16 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.87.0.0/16 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.88.0.0/16 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.89.0.0/16 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.90.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.92.128.0/17 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.144.0.0/14 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.152.0.0/16 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.156.0.0/14 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.160.0.0/14 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.164.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.166.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.172.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.174.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.196.0.0/15 comment="Amazon.com, Inc.United States" list=games
+add address=54.198.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=54.204.0.0/15 comment="Amazon.com, Inc.United States" list=games
+add address=54.208.0.0/15 comment="Amazon.com, Inc.United States" list=games
+add address=54.209.0.0/17 comment="Amazon United States" list=games
+add address=54.209.128.0/17 comment="Amazon United States" list=games
+add address=54.210.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=54.211.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=54.221.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=54.224.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.226.0.0/15 comment="Amazon Technologies Inc.United States" \
+    list=games
+add address=54.234.0.0/15 comment="Amazon.com, Inc.United States" list=games
+add address=54.236.0.0/18 comment="Amazon.com, Inc.United States" list=games
+add address=54.236.64.0/18 comment="Amazon.com, Inc.United States" list=games
+add address=54.236.128.0/17 comment="Amazon.com, Inc.United States" list=\
+    games
+add address=54.236.128.0/18 comment="Amazon United States" list=games
+add address=54.236.192.0/18 comment="Amazon United States" list=games
+add address=54.237.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=54.240.8.0/21 comment="Amazon Web Services, LLCUnited States" \
+    list=games
+add address=54.240.30.0/23 comment="Amazon Web Services, LLCUnited States" \
+    list=games
+add address=54.240.32.0/20 comment="Amazon Web Services, LLCUnited States" \
+    list=games
+add address=54.240.48.0/23 comment="Amazon Web Services, LLCUnited States" \
+    list=games
+add address=54.242.0.0/15 comment="Amazon.com, Inc.United States" list=games
+add address=67.202.0.0/18 comment="Amazon.com, Inc.United States" list=games
+add address=72.44.32.0/19 comment="Amazon.com, Inc.United States" list=games
+add address=75.101.128.0/17 comment="Amazon.com, Inc.United States" list=\
+    games
+add address=107.20.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=107.21.0.0/18 comment="Amazon.com, Inc.United States" list=games
+add address=107.21.64.0/18 comment="Amazon.com, Inc.United States" list=games
+add address=107.21.128.0/17 comment="Amazon.com, Inc.United States" list=\
+    games
+add address=107.22.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=107.23.0.0/17 comment="Amazon.com, Inc.United States" list=games
+add address=107.23.128.0/17 comment="Amazon.com, Inc.United States" list=\
+    games
+add address=174.129.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=184.72.64.0/19 comment="Amazon.com, Inc.United States" list=games
+add address=184.72.96.0/19 comment="Amazon.com, Inc.United States" list=games
+add address=184.72.128.0/17 comment="Amazon.com, Inc.United States" list=\
+    games
+add address=184.73.0.0/16 comment="Amazon.com, Inc.United States" list=games
+add address=204.236.192.0/18 comment="Amazon.com, Inc.United States" list=\
+    games
+add address=204.236.224.0/19 comment="Amazon.com, Inc.United States" list=\
+    games
+add address=216.182.224.0/21 comment="Amazon.com, Inc.United States" list=\
+    games
+add address=5.42.160.0/20 comment="Blizzard Entertainment, IncFrance" list=\
+    games
+add address=5.42.176.0/20 comment="Blizzard Entertainment, IncFrance" list=\
+    games
+add address=24.105.0.0/21 comment="Blizzard ENTERTAINMENTUnited States" list=\
+    games
+add address=24.105.8.0/21 comment="Blizzard ENTERTAINMENTUnited States" list=\
+    games
+add address=24.105.16.0/22 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.20.0/22 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.25.0/24 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.26.0/23 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.28.0/24 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.29.0/24 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.30.0/24 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.32.0/21 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.40.0/21 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.52.0/22 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.57.0/24 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.60.0/24 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.61.0/24 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.62.0/24 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=24.105.63.0/24 comment="Blizzard ENTERTAINMENTUnited States" \
+    list=games
+add address=37.244.0.0/20 comment="Blizzard Entertainment IncEuropean Union" \
+    list=games
+add address=37.244.16.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.17.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.18.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.19.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.20.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.21.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.26.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.27.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.28.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.29.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.32.0/19 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.38.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.50.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.55.0/24 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.56.0/22 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=37.244.60.0/22 comment=\
+    "Blizzard Entertainment, IncEuropean Union" list=games
+add address=59.153.40.0/22 comment=\
+    "Blizzard Entertainment, IncJapanROA Signed and Invalid" list=games
+add address=62.115.244.0/22 comment=\
+    "Blizzard EntertainmentEuropean UnionROA Signed and Invalid" list=games
+add address=80.239.208.0/22 comment="Blizzard EntertainmentEuropean Union" \
+    list=games
+add address=103.198.32.0/23 comment="Blizzard Entertainment, Inc.Australia" \
+    list=games
+add address=185.60.112.0/23 comment="Blizzard Entertainment, IncFrance" list=\
+    games
+add address=185.60.114.0/23 comment=\
+    "Blizzard Entertainment, IncFranceROA Signed and Invalid" list=games
+add address=195.12.244.0/22 comment="Blizzard Entertainment" list=games
+add address=155.133.224.0/23 comment=\
+    "Valve CorporationGermanyROA Signed and Valid" list=games
+add address=155.133.233.0/24 comment=\
+    "Valve CorporationGermanyROA Signed and Valid" list=games
+add address=155.133.234.0/24 comment=\
+    "Valve CorporationGermanyROA Signed and Valid" list=games
+add address=155.133.255.0/24 comment=\
+    "Valve CorporationGermanyROA Signed and Valid" list=games
+add address=190.216.121.0/24 comment="Level 3 Peru S.A.Argentina" list=games
+add address=8.31.96.0/22 comment="Nexon America Inc" list=games
+add address=8.31.96.0/23 comment="Nexon America Inc" list=games
+add address=8.31.97.0/24 comment="Nexon America Inc" list=games
+add address=8.31.98.0/24 comment="Nexon America Inc" list=games
+add address=8.31.101.0/24 comment="Nexon America Inc" list=games
+add address=8.31.102.0/24 comment="Nexon America Inc" list=games
+add address=8.31.103.0/24 comment="Nexon America Inc" list=games
+add address=208.85.108.0/22 comment="Nexon America Inc" list=games
+add address=208.85.108.0/24 comment="Nexon America Inc" list=games
+add address=208.85.109.0/24 comment="Nexon America Inc" list=games
+add address=208.85.110.0/24 comment="Nexon America Inc" list=games
+add address=208.85.111.0/24 comment="Nexon America Inc" list=games
+add address=103.4.0.0/22 comment="Dwi Tunggal Putra Indonesia" list=games
+add address=103.6.40.0/22 comment="Dunia Virtual Online Indonesia" list=games
+add address=103.7.184.0/22 comment="Daxa Network International Indonesia" \
+    list=games
+add address=103.9.44.0/22 comment="Oloma Sumber Tehnik Indonesia" list=games
+add address=103.28.20.0/22 comment="Sigra Adhi Sejahtera Indonesia" list=\
+    games
+add address=103.251.12.0/22 comment="Alphaomega Wahana Nusantara Indonesia" \
+    list=games
+add address=111.221.40.0/22 comment="Daxa Network International Indonesia" \
+    list=games
+add address=116.90.160.0/22 comment="Dwi Tunggal Putra Indonesia" list=games
+add address=116.90.164.0/22 comment="Pemerintah Daerah Tarakan Indonesia" \
+    list=games
+add address=116.90.168.0/22 comment="Oloma Sumber Tehnik Indonesia" list=\
+    games
+add address=116.90.172.0/22 comment="NETplus Technology Indonesia" list=games
+add address=122.128.24.0/22 comment="Dwi Tunggal Putra Indonesia" list=games
+add address=122.128.28.0/22 comment="Dwi Tunggal Putra Indonesia" list=games
+add address=150.107.108.0/22 comment="Dwi Tunggal Putra Indonesia" list=games
+add address=202.43.160.0/22 comment="Dwi Tunggal Putra, Indonesia" list=games
+add address=202.43.164.0/22 comment="Dwi Tunggal Putra, . Indonesia" list=\
+    games
+add address=202.43.168.0/22 comment="Dwi Tunggal Putra, . Indonesia" list=\
+    games
+add address=202.43.172.0/22 comment="Dwi Tunggal Putra, . Indonesia" list=\
+    games
+add address=202.78.192.0/22 comment="Dwi Tunggal Putra Indonesia" list=games
+add address=202.78.196.0/22 comment="Dwi Tunggal Putra Indonesia" list=games
+add address=202.78.200.0/22 comment="Graha Sarana Data Indonesia" list=games
+add address=202.78.204.0/22 comment="Net2Cyber Indonesia" list=games
+add address=202.146.32.0/22 comment=\
+    ". PRIMEDIA ARMOEKADATA INTERNET Indonesia" list=games
+add address=203.134.232.0/22 comment="BUANTER-NET-SBY Indonesia" list=games
+add address=203.134.236.0/22 comment="Dwi Tunggal Putra Indonesia" list=games
+add address=203.173.92.0/22 comment="Dwi Tunggal Putra, . Indonesia" list=\
+    games
+add address=192.81.240.0/22 comment=\
+    "TAKE-TWO INTERACTIVE SOFTWARE, INC. United States" list=games
+add address=192.81.240.0/24 comment=\
+    "TAKE-TWO INTERACTIVE SOFTWARE, INC. United States" list=games
+add address=192.81.241.0/24 comment=\
+    "TAKE-TWO INTERACTIVE SOFTWARE, INC. United States" list=games
+add address=192.81.242.0/24 comment=\
+    "TAKE-TWO INTERACTIVE SOFTWARE, INC. United States" list=games
+add address=192.81.243.0/24 comment=\
+    "TAKE-TWO INTERACTIVE SOFTWARE, INC. United States" list=games
+add address=192.81.244.0/22 comment=\
+    "TAKE-TWO INTERACTIVE SOFTWARE, INC. United States" list=games
+add address=192.81.244.0/24 comment=\
+    "TAKE-TWO INTERACTIVE SOFTWARE, INC. United States" list=games
+add address=192.81.245.0/24 comment=\
+    "TAKE-TWO INTERACTIVE SOFTWARE, INC. United States" list=games
+add address=192.81.246.0/24 comment=\
+    "TAKE-TWO INTERACTIVE SOFTWARE, INC. United States" list=games
+add address=192.81.247.0/24 comment=\
+    "TAKE-TWO INTERACTIVE SOFTWARE, INC. United States" list=games
+add address=41.63.64.0/18 comment="Limelight Networks South Africa" list=\
+    games
+add address=68.142.64.0/18 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=68.142.64.0/22 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=68.142.68.0/22 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=68.142.127.0/24 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=69.28.128.0/18 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=69.28.143.0/24 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=69.28.180.0/24 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=69.28.190.0/23 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=69.164.0.0/18 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=69.164.52.0/24 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=69.164.54.0/23 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=69.164.58.0/24 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=87.248.192.0/19 comment="United Kingdom" list=games
+add address=95.140.224.0/20 comment="Limelight Networks, INC. United Kingdom" \
+    list=games
+add address=111.119.0.0/22 comment="Limelight Networks Asia Pacific Japan" \
+    list=games
+add address=111.119.4.0/22 comment="Limelight Networks Asia Pacific Japan" \
+    list=games
+add address=111.119.20.0/23 comment="Limelight Networks Asia Pacific Japan" \
+    list=games
+add address=111.119.22.0/23 comment="Limelight Networks Asia Pacific Japan" \
+    list=games
+add address=111.119.24.0/21 comment="Limelight Networks Asia Pacific Japan" \
+    list=games
+add address=117.121.248.0/22 comment=\
+    "Limelight Networks Asia Pacific Australia" list=games
+add address=117.121.248.0/23 comment=\
+    "Limelight Networks Asia Pacific Australia" list=games
+add address=117.121.250.0/23 comment=\
+    "Limelight Networks Asia Pacific Australia" list=games
+add address=117.121.254.0/23 comment=\
+    "Limelight Networks Asia Pacific Australia" list=games
+add address=140.99.33.0/24 comment=\
+    "Datability Software Systems, Inc. United States" list=games
+add address=178.79.192.0/18 comment="European Union" list=games
+add address=178.79.214.0/23 comment="European Union" list=games
+add address=178.79.232.0/22 comment="European Union" list=games
+add address=178.79.236.0/22 comment="European Union" list=games
+add address=178.79.240.0/21 comment="European Union" list=games
+add address=178.79.248.0/21 comment="European Union" list=games
+add address=199.1.1.0/24 comment="Sprint United States" list=games
+add address=203.77.184.0/22 comment="Limelight Networks Asia Pacific Japan" \
+    list=games
+add address=203.77.188.0/22 comment="Limelight Networks Asia Pacific Japan" \
+    list=games
+add address=203.77.188.0/23 comment="Limelight Networks Asia Pacific Japan" \
+    list=games
+add address=206.165.200.0/22 comment="Limelight Networks United States" list=\
+    games
+add address=207.218.166.0/24 comment=\
+    "Level 3 Communications, Inc. United States" list=games
+add address=208.48.140.0/22 comment="Limelight Networks United States" list=\
+    games
+add address=208.48.140.0/24 comment="Limelight Networks United States" list=\
+    games
+add address=208.111.128.0/18 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=208.111.180.0/22 comment="Limelight Networks, Inc. United States" \
+    list=games
+add address=208.111.184.0/24 comment="Limelight Networks, Inc." list=games
+add address=155.133.227.0/24 comment="Valve CorporationGermany" list=games
+add address=155.133.228.0/23 comment="Valve CorporationGermany" list=games
+add address=155.133.232.0/24 comment=\
+    "Valve CorporationGermanyROA Signed and Valid" list=games
+add address=155.133.235.0/24 comment="Valve CorporationGermany" list=games
+add address=155.133.236.0/23 comment=\
+    "Valve CorporationGermanyROA Signed and Valid" list=games
+add address=208.78.164.0/23 comment=\
+    "Valve CorporationUnited StatesROA Signed and Valid" list=games
+add address=208.78.166.0/24 comment=\
+    "Valve CorporationUnited StatesROA Signed and Valid" list=games
+add address=208.78.167.0/24 comment="Valve Corporation" list=games
+
+
+/ip firewall layer7-protocol
+add name=torrent1 regexp="^.+(Torrent|torrent)"
+add name=torrent2 regexp="^(bittorrent protocol|azver1\$|get /scrape\\\\\?info_hash=)|d1:ad2:id20:|87P\\)[RP]"
+add name=torrent3 regexp="^(\\x13bittorrent protocol|azver\\x01\$|get /scrape\\\?info_hash=get /announce\\\?info_hash=|get /client/bitcomet/|GET /data\\\?fid=)|d1:ad2:id20:|\\x08'7P\\)[RP]"
+add name=torrent4 regexp="^.*(get|GET).+(torrent|thepiratebay|isohunt|entertane|demonoid|btjunkie|mininova|flixflux|torrentz|vertor|h33t|btscene|bitunity|bittoxic|thunderbytes|entertane|zoozle|vcdq|bitnova|bitsoup|meganova|fulldls|btbot|flixflux|seedpeer|fenopy|gpirate|commonbits).*\$"
+
+
+# asusmsi wan = ether1
+/ip firewall mangle
+add action=jump chain=forward in-interface=ether1 jump-target=download
+add action=mark-packet chain=download comment=icmp-dns-download new-packet-mark=icmp-dns-download passthrough=no protocol=icmp
+add action=mark-packet chain=download comment=icmp-dns-download new-packet-mark=icmp-dns-download passthrough=no protocol=tcp src-port=53,5353,123
+add action=mark-packet chain=download comment=icmp-dns-download new-packet-mark=icmp-dns-download passthrough=no protocol=udp src-port=53,5353,123
+add action=mark-packet chain=download comment=ggc-download new-packet-mark=ggc-download passthrough=no src-address-list=ggc-telkom
+add action=mark-packet chain=download comment=google-download new-packet-mark=google-download passthrough=no src-address-list=google
+add action=mark-packet chain=download comment=sosmed-download new-packet-mark=sosmed-download passthrough=no src-address-list=sosmed
+add action=mark-packet chain=download comment=browsing-download connection-rate=0-512k new-packet-mark=browsing-download passthrough=no protocol=tcp \
+    src-port=80,443
+add action=mark-packet chain=download comment=browsing-download connection-rate=0-512k new-packet-mark=browsing-download passthrough=no protocol=udp \
+    src-port=80,443
+add action=mark-packet chain=download comment=trafik-download new-packet-mark=trafik-download passthrough=no protocol=tcp src-port=\
+    4500,5000,5500-7100,9000,9091,3000-3200
+add action=mark-packet chain=download comment=trafik-download new-packet-mark=trafik-download passthrough=no protocol=udp src-port=\
+    4500,5000,5500-7100,9000,9091,3000-3200
+add action=mark-packet chain=download comment=trafik-download new-packet-mark=trafik-download passthrough=no protocol=tcp src-port=\
+    0-2000,5050,8777,8000-8999,5353,5938,8291,12671-12675,16800
+add action=mark-packet chain=download comment=trafik-download new-packet-mark=trafik-download passthrough=no protocol=udp src-port=\
+    0-2000,5050,8777,8000-8999,5353,5938,8291,12671-12675,16800
+add action=mark-packet chain=download comment=trafik-download layer7-protocol=torrent1 new-packet-mark=trafik-download passthrough=no
+add action=mark-packet chain=download comment=trafik-download layer7-protocol=torrent2 new-packet-mark=trafik-download passthrough=no
+add action=mark-packet chain=download comment=trafik-download layer7-protocol=torrent3 new-packet-mark=trafik-download passthrough=no
+add action=mark-packet chain=download comment=trafik-download layer7-protocol=torrent4 new-packet-mark=trafik-download passthrough=no
+add action=mark-packet chain=download comment=high-priority-download new-packet-mark=high-priority-download passthrough=no
+add action=return chain=download
+add action=jump chain=forward jump-target=upload out-interface=ether1
+add action=mark-packet chain=upload comment=icmp-dns-upload new-packet-mark=icmp-dns-upload passthrough=no protocol=icmp
+add action=mark-packet chain=upload comment=icmp-dns-upload dst-port=53,5353,123 new-packet-mark=icmp-dns-upload passthrough=no protocol=tcp
+add action=mark-packet chain=upload comment=icmp-dns-upload dst-port=53,5353,123 new-packet-mark=icmp-dns-upload passthrough=no protocol=udp
+add action=mark-packet chain=upload comment=ggc-upload dst-address-list=ggc-telkom new-packet-mark=ggc-upload passthrough=no
+add action=mark-packet chain=upload comment=google-upload dst-address-list=google new-packet-mark=google-upload passthrough=no
+add action=mark-packet chain=upload comment=sosmed-upload dst-address-list=sosmed new-packet-mark=sosmed-upload passthrough=no
+add action=mark-packet chain=upload comment=browsing-upload connection-rate=0-500k dst-port=80,443 new-packet-mark=browsing-upload passthrough=no protocol=\
+    tcp
+add action=mark-packet chain=upload comment=browsing-upload connection-rate=0-500k dst-port=80,443 new-packet-mark=browsing-upload passthrough=no protocol=\
+    udp
+add action=mark-packet chain=upload comment=trafik-upload dst-port=4500,5000,5500-7100,9000,9091,3000-3200 new-packet-mark=trafik-upload passthrough=no \
+    protocol=tcp
+add action=mark-packet chain=upload comment=trafik-upload dst-port=4500,5000,5500-7100,9000,9091,3000-3200 new-packet-mark=trafik-upload passthrough=no \
+    protocol=udp
+add action=mark-packet chain=upload comment=trafik-upload dst-port=0-2000,5050,8777,8000-8999,5353,5938,8291,12671-12675,16800 new-packet-mark=trafik-upload \
+    passthrough=no protocol=tcp
+add action=mark-packet chain=upload comment=trafik-upload dst-port=0-2000,5050,8777,8000-8999,5353,5938,8291,12671-12675,16800 new-packet-mark=trafik-upload \
+    passthrough=no protocol=udp
+add action=mark-packet chain=upload comment=trafik-upload layer7-protocol=torrent1 new-packet-mark=trafik-upload passthrough=no
+add action=mark-packet chain=upload comment=trafik-upload layer7-protocol=torrent2 new-packet-mark=trafik-upload passthrough=no
+add action=mark-packet chain=upload comment=trafik-upload layer7-protocol=torrent3 new-packet-mark=trafik-upload passthrough=no
+add action=mark-packet chain=upload comment=trafik-upload layer7-protocol=torrent4 new-packet-mark=trafik-upload passthrough=no
+add action=mark-packet chain=upload comment=high-priority-upload new-packet-mark=high-priority-upload passthrough=no
+add action=return chain=upload
+
+
+
+
+/queue tree
+add max-limit=1G name=A.DOWNLOAD parent=global queue=default
+add limit-at=64k max-limit=100M name=A.1.ICMP-DNS packet-mark=icmp-dns-download parent=A.DOWNLOAD priority=1 queue=default
+add limit-at=10M max-limit=100M name=A.2.HIGH-PRIORITY packet-mark=high-priority-download parent=A.DOWNLOAD priority=3 queue=default
+add limit-at=80M max-limit=100M name=A.3.TRAFIK parent=A.DOWNLOAD queue=pcq-download-default
+add limit-at=5M max-limit=100M name=A.3.1.BROWSING packet-mark=browsing-download parent=A.3.TRAFIK priority=5 queue=default
+add limit-at=5M max-limit=100M name=A.3.2.GGC packet-mark=ggc-download parent=A.3.TRAFIK priority=5 queue=default
+add limit-at=5M max-limit=100M name=A.3.3.SOSMED packet-mark=sosmed-download parent=A.3.TRAFIK priority=6 queue=default
+add limit-at=5M max-limit=100M name=A.3.4.GOOGLE packet-mark=google-download parent=A.3.TRAFIK priority=7 queue=default
+add limit-at=5M max-limit=100M name=A.3.5.UNPRIORITY packet-mark=trafik-download parent=A.3.TRAFIK queue=default
+
+/queue tree
+add max-limit=1G name=B.UPLOAD parent=global queue=default
+add limit-at=64k max-limit=100M name=B.1.ICMP-DNS packet-mark=icmp-dns-upload parent=B.UPLOAD priority=1 queue=default
+add limit-at=10M max-limit=100M name=B.2.HIGH-PRIORITY packet-mark=high-priority-upload parent=B.UPLOAD priority=3 queue=default
+add limit-at=80M max-limit=100M name=B.3.TRAFIK parent=B.UPLOAD queue=pcq-upload-default
+add limit-at=5M max-limit=100M name=B.3.1.BROWSING packet-mark=browsing-upload parent=B.3.TRAFIK priority=5 queue=default
+add limit-at=5M max-limit=100M name=B.3.2.GGC packet-mark=ggc-upload parent=B.3.TRAFIK priority=5 queue=default
+add limit-at=5M max-limit=100M name=B.3.3.SOSMED packet-mark=sosmed-upload parent=B.3.TRAFIK priority=6 queue=default
+add limit-at=5M max-limit=100M name=B.3.4.GOOGLE packet-mark=google-upload parent=B.3.TRAFIK priority=7 queue=default
+add limit-at=5M max-limit=100M name=B.3.5.UNPRIORITY packet-mark=trafik-upload parent=B.3.TRAFIK queue=default
